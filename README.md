@@ -3,7 +3,7 @@
 Projeto desenvolvido para a disciplina **Desenvolvimento Web Back-End** (UNINTER – Centro Universitário Internacional, Profa. Luciane Kanashiro, Me.).
 
 - **Aluna:** Ligia Maria Possati de Souza
-- **RU:** 5585706
+
 
 ## Sobre o Projeto
 
